@@ -1,0 +1,77 @@
+[
+  {
+    "file": "docs/start.md",
+    "title": "Read a code from both ends",
+    "part": "Orientation"
+  },
+  {
+    "file": "docs/01.md",
+    "title": "1. From symbols to error protection",
+    "part": "Distance and field tools"
+  },
+  {
+    "file": "docs/02.md",
+    "title": "2. Construct, decode, and compare codes",
+    "part": "Distance and field tools"
+  },
+  {
+    "file": "docs/03.md",
+    "title": "3. Designing for two accidental flips",
+    "part": "Distance and field tools"
+  },
+  {
+    "file": "docs/04.md",
+    "title": "4. Algebra for finite alphabets",
+    "part": "Distance and field tools"
+  },
+  {
+    "file": "docs/05.md",
+    "title": "5. Polynomial structure in cyclic codes",
+    "part": "Cyclic codes and symmetry"
+  },
+  {
+    "file": "docs/06.md",
+    "title": "6. Coordinate symmetry as a design tool",
+    "part": "Cyclic codes and symmetry"
+  },
+  {
+    "file": "docs/07.md",
+    "title": "7. Design distance by choosing consecutive roots",
+    "part": "Cyclic codes and symmetry"
+  },
+  {
+    "file": "docs/08.md",
+    "title": "8. Count the codewords by weight",
+    "part": "Distributions and designs"
+  },
+  {
+    "file": "docs/09.md",
+    "title": "9. Designs, symmetry, and finite games",
+    "part": "Distributions and designs"
+  },
+  {
+    "file": "docs/10.md",
+    "title": "10. When parameters do and do not identify a code",
+    "part": "Distributions and designs"
+  },
+  {
+    "file": "docs/app-a.md",
+    "title": "Appendix companion: interpreting code data",
+    "part": "Appendix"
+  },
+  {
+    "file": "docs/labs.md",
+    "title": "Error-control labs",
+    "part": "Practice and sources"
+  },
+  {
+    "file": "docs/review.md",
+    "title": "Error-control self-checks",
+    "part": "Practice and sources"
+  },
+  {
+    "file": "docs/references.md",
+    "title": "Edition and sources",
+    "part": "Practice and sources"
+  }
+]

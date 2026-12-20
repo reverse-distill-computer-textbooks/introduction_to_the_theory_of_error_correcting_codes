@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 164" role="img" aria-labelledby="t d">
+<title id="t">Encode, observe, correct</title><desc id="d">Four payload bits become seven code bits. Noise can alter a bit. The receiver uses a syndrome under a one-error assumption.</desc>
+<rect width="720" height="164" rx="13" fill="#edf7fa"/>
+<g fill="#fff" stroke="#618b99"><rect x="22" y="49" width="200" height="87" rx="10"/><rect x="260" y="49" width="200" height="87" rx="10"/><rect x="498" y="49" width="200" height="87" rx="10"/></g>
+<g fill="#173e50" font-family="sans-serif" text-anchor="middle"><text x="360" y="29" font-size="22" font-weight="bold">Keep three contracts separate</text><text x="122" y="83" font-size="18">Encode</text><text x="122" y="112" font-size="13">Add known redundancy</text><text x="360" y="83" font-size="18">Observe</text><text x="360" y="112" font-size="13">State the noise model</text><text x="598" y="83" font-size="18">Correct</text><text x="598" y="112" font-size="13">Stay within the guarantee</text></g>
+</svg>

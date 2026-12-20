@@ -1,0 +1,17 @@
+# Chapter index
+
+- [Read a code from both ends](docs/start.md)
+- [1. From symbols to error protection](docs/01.md)
+- [2. Construct, decode, and compare codes](docs/02.md)
+- [3. Designing for two accidental flips](docs/03.md)
+- [4. Algebra for finite alphabets](docs/04.md)
+- [5. Polynomial structure in cyclic codes](docs/05.md)
+- [6. Coordinate symmetry as a design tool](docs/06.md)
+- [7. Design distance by choosing consecutive roots](docs/07.md)
+- [8. Count the codewords by weight](docs/08.md)
+- [9. Designs, symmetry, and finite games](docs/09.md)
+- [10. When parameters do and do not identify a code](docs/10.md)
+- [Appendix companion: interpreting code data](docs/app-a.md)
+- [Error-control labs](docs/labs.md)
+- [Error-control self-checks](docs/review.md)
+- [Edition and sources](docs/references.md)
